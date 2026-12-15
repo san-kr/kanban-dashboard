@@ -17,7 +17,7 @@ pipeline {
 
     environment {
         // >>> CHANGE THIS to your Docker Hub namespace <<<
-        IMAGE_REPO     = 'YOUR_DOCKERHUB_USERNAME/kanban-dashboard'
+        IMAGE_REPO     = 'sankr/kanban-dashboard'
         REGISTRY_CREDS = 'dockerhub-creds'      // Jenkins credential ID (Username + Password/Token)
     }
 
