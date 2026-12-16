@@ -7,7 +7,7 @@ ENV PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 CI=true
 COPY package.json package-lock.json ./
 RUN npm ci
 COPY . .
-RUN npm run build
+RUN rm -rf node_modules && npm ci && npm run build
 
 # ---------- Stage 2: slim, non-root runtime ----------
 FROM nginxinc/nginx-unprivileged:1.27-alpine
