@@ -62,4 +62,4 @@ Run the job with **SIMULATE_FAILURE = true**. The new container is forced unheal
 - App: http://<EC2_PUBLIC_IP>/
 - Docker Hub: https://hub.docker.com/r/<user>/kanban-dashboard
 
-jenkins check
+
