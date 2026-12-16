@@ -1,0 +1,17 @@
+node_modules
+dist
+.git
+.gitignore
+.env
+.env.*
+*.log
+Dockerfile
+.dockerignore
+Jenkinsfile
+deploy
+README.md
+.vscode
+.idea
+coverage
+playwright-report
+test-results
