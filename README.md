@@ -2,7 +2,7 @@
 
 GitHub → Jenkins → Docker build → Docker Hub → EC2 (blue-green) → health validation
 
-## 1. Application
+# 1. Application
 - Stack: React 18 + TypeScript + Vite + Tailwind (static SPA, data in browser `localStorage`)
 - Local run: `npm ci && npm run dev` → http://localhost:5173
 - Production build: `npm run build` → static files in `dist/`
